@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 91c036588776c974db71018cf07fe044
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Rocket: {instanceID: 0}
+  - weaponSelect: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

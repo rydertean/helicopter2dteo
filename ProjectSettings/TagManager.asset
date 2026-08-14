@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - RWR
+  - HVAP
+  - AG22
+  - Enemy
+  - ESAM
+  - EBullet
+  - Projectile
+  - EnemyG
+  - FLAK
+  - SABOT
+  - Jammer
+  - Alarm
+  - HEAT
+  - AAM100
+  - AG21
+  - ARM99
+  - friend
+  - APDS
+  - PlayerJammer
+  - Tracer
+  - 406
+  - explosion
+  - LaserRF
+  - APDS-ALLY
+  - 7.62-ALLY
+  - LASER
+  - beam
+  - AG-22B
+  - Biggest-Explosion
+  - Waypoint
+  - WayPointIndicator
+  - apcend
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Bullet
+  - FlyingThings
+  - Helicopters
+  - 
+  - GroundThings
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - indicatormap
+  - guimap
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: FlyingThings
+    uniqueID: 1348262097
+    locked: 0
+  - name: Helicopters
+    uniqueID: 3027209993
+    locked: 0
+  - name: GroundThings
+    uniqueID: 3729225639
+    locked: 0
