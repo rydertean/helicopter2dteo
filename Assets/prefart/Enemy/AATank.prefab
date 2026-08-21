@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8748388328363140965}
   - component: {fileID: 2626725592604766107}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: EnemyGFXarmor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -349,6 +349,7 @@ MonoBehaviour:
   RPM: 4
   ROF: 2
   Shoot: {fileID: 3817261243530600688}
+  Helicopter: {fileID: 0}
 --- !u!114 &3817261243030289420
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -367,6 +368,7 @@ MonoBehaviour:
   EnemyLock: 0
   LockedRot: 0
   Shoot: {fileID: 3817261242378188923}
+  Helicopter: {fileID: 0}
 --- !u!114 &1749977034150177731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -385,6 +387,7 @@ MonoBehaviour:
   EnemyLock: 0
   LockedRot: 0
   Shoot: {fileID: 7610381297270767127}
+  Helicopter: {fileID: 0}
 --- !u!1 &3817261243530600689
 GameObject:
   m_ObjectHideFlags: 0

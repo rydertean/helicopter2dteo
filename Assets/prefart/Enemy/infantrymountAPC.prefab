@@ -180,7 +180,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4928694584019945831}
   - component: {fileID: 8618967790332631720}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: EnemyGFXarmor
   m_TagString: Untagged
   m_Icon: {fileID: 0}

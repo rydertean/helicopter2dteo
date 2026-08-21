@@ -180,6 +180,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 853028092505896081}
+  Helicopter: {fileID: 0}
 --- !u!114 &853028091679245329
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -198,6 +199,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 853028091513540552}
+  Helicopter: {fileID: 0}
 --- !u!61 &-5611534068973438494
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -371,7 +373,7 @@ GameObject:
   m_Component:
   - component: {fileID: 935718995868093860}
   - component: {fileID: 8523396530748726389}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: EnemyGFXbuilding
   m_TagString: Untagged
   m_Icon: {fileID: 0}

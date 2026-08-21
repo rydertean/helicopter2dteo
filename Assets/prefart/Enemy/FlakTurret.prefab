@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7065069424744059932}
   - component: {fileID: 8287675639246065042}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: EnemyGFXbuilding
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -319,6 +319,7 @@ MonoBehaviour:
   RPM: 1
   ROF: 1.2
   Shoot: {fileID: 6653940485044242512}
+  Helicopter: {fileID: 0}
 --- !u!114 &6653940483331019946
 MonoBehaviour:
   m_ObjectHideFlags: 0

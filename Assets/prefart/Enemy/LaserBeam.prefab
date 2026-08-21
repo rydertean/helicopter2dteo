@@ -66,6 +66,7 @@ MonoBehaviour:
   Ammo: 55
   Tango: {fileID: 0}
   EnemyLock: 0
+  Helicopter: {fileID: 0}
 --- !u!1 &3991343060456058785
 GameObject:
   m_ObjectHideFlags: 0
@@ -76,7 +77,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1826567407125470259}
   - component: {fileID: 29147207656144309}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: EnemyGFXbuilding
   m_TagString: Untagged
   m_Icon: {fileID: 0}

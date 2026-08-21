@@ -148,13 +148,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Enemy: {fileID: 0}
-  speed: 240
-  turnRate: 360
+  speed: 380
+  turnRate: 200
   MissileBurnTime: 0
   MissileTime: 60
   MissileTime2: 0
   SpeedLose: 0
   Explosion: {fileID: 1902602843116519304, guid: bcca46437d9d7004992c0974d41652c8, type: 3}
+  Helicopter: {fileID: 0}
 --- !u!58 &1844394216569868671
 CircleCollider2D:
   m_ObjectHideFlags: 0

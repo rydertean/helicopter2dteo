@@ -2403,6 +2403,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 1893002572}
+  Helicopter: {fileID: 0}
 --- !u!58 &331920881
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -6082,6 +6083,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 1623300836}
+  Helicopter: {fileID: 0}
 --- !u!58 &981228835
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -9710,6 +9712,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 545805134}
+  Helicopter: {fileID: 0}
 --- !u!58 &1419344260
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -14717,7 +14720,8 @@ PrefabInstance:
       propertyPath: RadarWarningText
       value: 
       objectReference: {fileID: 770641336}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6054923244560676364, guid: 2866298d20092184992210d69bdf87ae, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2866298d20092184992210d69bdf87ae, type: 3}
 --- !u!4 &1947779777 stripped
 Transform:
@@ -15564,6 +15568,7 @@ MonoBehaviour:
   EnemyLock: 0
   TimeToFire: 0
   Shoot: {fileID: 1988161589}
+  Helicopter: {fileID: 0}
 --- !u!58 &2077003635
 CircleCollider2D:
   m_ObjectHideFlags: 0

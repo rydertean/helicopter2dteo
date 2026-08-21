@@ -126,7 +126,7 @@ GameObject:
   - component: {fileID: 3532212888277091527}
   - component: {fileID: 5009601072909371218}
   - component: {fileID: 3030147691120229095}
-  m_Layer: 10
+  m_Layer: 31
   m_Name: Square
   m_TagString: LaserRF
   m_Icon: {fileID: 0}

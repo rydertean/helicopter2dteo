@@ -7,17 +7,18 @@ using TMPro;
 
 public class DialougeTrigger : MonoBehaviour
 {
-    public TextMeshProUGUI Title;
-    public TextMeshProUGUI Dialouge;
-
-    public GameObject TitleGM;
-    public GameObject DialougeGM;
-
     public bool Chatter;
     public bool Resuply;
     public bool tempText;
     public bool LevelFinish;
     public bool PointsVictoryCondition;
+    public bool BaseLoseCondition = false;
+
+    public TextMeshProUGUI Title;
+    public TextMeshProUGUI Dialouge;
+
+    public GameObject TitleGM;
+    public GameObject DialougeGM;
 
     public float TextCount;
     public float TextTimer;
@@ -35,6 +36,9 @@ public class DialougeTrigger : MonoBehaviour
     private GamePoints GamePoints;
     public GameObject GameManager;
 
+    public GameObject Base;
+    private FriendlyFunctions FriendlyFunctions;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -47,11 +51,29 @@ public class DialougeTrigger : MonoBehaviour
         GunShoot = Gun.GetComponent<GunShoot>(); 
 
         GamePoints = GameManager.GetComponent<GamePoints>();
+
+        Base = GameObject.Find("Base");
+        FriendlyFunctions = Base.GetComponent<FriendlyFunctions>();
     }
 
     // Update is called once per frame
     void Update()
     {
+        if(FriendlyFunctions.Health <= 1 && BaseLoseCondition == true)
+        {
+            Title.text = Name;
+            Dialouge.text = "<<"  + "The Base Has Been Destroyed, you will be returning to the outpost" +  ">>";
+            DialougeGM.SetActive(true);
+            TitleGM.SetActive(true);
+            TextTimer += Time.deltaTime; 
+            if(TextTimer >= 5)
+            {
+                SceneManager.LoadScene(LevelSelect);
+            }       
+        }
+        {
+
+        }
         if(TextCount == 1 && Chatter == true)
         {
             Title.text = Name;
